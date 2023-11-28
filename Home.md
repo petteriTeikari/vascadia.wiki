@@ -1,1 +1,1 @@
-Welcome to the minivess-mlops wiki!
+TODO! migrate from https://github.com/petteriTeikari/minivess_mlops/wiki
